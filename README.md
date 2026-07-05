@@ -109,3 +109,7 @@ The dashboard is designed as a portfolio project demonstrating skills in data pr
 **Dr. Ephraim Mpofu**
 
 AI Solutions Architecture · AI Governance · Data Analytics · Enterprise AI Systems
+
+## Dashboard Preview
+
+![AI Research Dashboard](AI%20research%20project.png)
